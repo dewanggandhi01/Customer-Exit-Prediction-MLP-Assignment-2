@@ -98,13 +98,6 @@ Predictions were stored in the format specified in `sample_submission.csv` and u
 - [x] Made Kaggle Notebook public on submission day  
 - [x] Filled submission form and shared video + notebook URLs
 
----
-
-## 📌 Useful Links
-
-- 🔗 [Competition Join Link](https://www.kaggle.com/t/acfeb22080454b3899eea94f01e64573)  
-- 📄 [Submission & Peer Review Rubric](https://docs.google.com/document/d/e/2PACX-1vTGt489Zx6hsJUsAWXzsbPTpqnHPBrl7wtQkEoRkxGWptLTti53fOKtKpuZvLWpNva9KMarV-V25pUN/pub)  
-- 📝 [Form Submission Link](https://forms.gle/7gtRvm5hB3FtuQA57)
 
 ---
 

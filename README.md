@@ -4,7 +4,7 @@ This repository contains the complete solution for **MLP Assignment 2 (Term-2, 2
 
 📌 **Kaggle Competition Link**: [Kaggle Notebook](https://www.kaggle.com/code/dewanggandhi/mlp-assignment-2)  
 🎥 **Walkthrough Video**: [Watch Video](https://drive.google.com/file/d/19qcotmghwCcWXFpHnqCo3DxMCrWQTyDY/view?usp=sharing)  
-🗓️ **Submission Deadline**: July 23, 2025
+
 
 ---
 
